@@ -1,0 +1,32 @@
+# =============== FOLDER IGNORES ===============
+# These folders contain large binary files that are local and should not be tracked.
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+
+# Ignore the Visual Studio cache folder that causes permission errors
+.vs/
+
+# =============== FILE IGNORES ===============
+# Exclude Visual Studio and MonoDevelop solution/project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Unity Cache files
+*.meta.cache
+*.pidb
+*.pdb
+*.mdb
+
+# Log files and OS generated files
+*.log
+.DS_Store
